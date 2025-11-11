@@ -368,7 +368,7 @@ def get_simanl_atoms(
     species: "autode.species.Species",
     dist_consts: Optional[Dict] = None,
     conf_n: int = 0,
-    save_xyz: bool = True,
+    save_xyz: bool = False,
     also_return_energy: bool = False,
 ):
     r"""
@@ -487,7 +487,7 @@ def get_simanl_conformer(
     species: "autode.species.Species",
     dist_consts: Optional[Dict] = None,
     conf_n: int = 0,
-    save_xyz: bool = True,
+    save_xyz: bool = False,
 ) -> "autode.conformers.Conformer":
     """
     Generate a conformer of a species using randomise+relax with a simple FF
